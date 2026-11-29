@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://coopgolfs.github.io/frogs-in-iowa/boreal-chorus-frog.html">
 <link rel="stylesheet" href="style.css">
+<script src="audio-player.js" defer></script>
 </head>
 <body>
 
@@ -42,17 +43,25 @@
   <h2>The boreal chorus frog call</h2>
   <p>A single male gives a short, pulsed trill that rises in pitch from start to finish, lasting about a second and repeated every few seconds. The Iowa DNR compares it to running a finger along a fine-toothed comb, and that is the best field description there is. In a chorus, dozens of males overlap and the sound becomes a continuous ripple of rising notes, rough and dry rather than clear or musical. Chorus frogs often call from late afternoon into the night on mild days, not only after dark.</p>
 
-  <figure class="video">
-    <div class="video-frame">
-      <iframe src="https://www.youtube-nocookie.com/embed/m5sflXRWH5A" title="Boreal chorus frog calls, Iowa DNR" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-    </div>
-    <figcaption>Hear it for yourself: boreal chorus frog calls, from the Iowa Department of Natural Resources. <a href="https://www.youtube.com/watch?v=m5sflXRWH5A" target="_blank" rel="noopener">Watch on YouTube</a> if the video does not load.</figcaption>
-  </figure>
 
   <h2>What it looks like</h2>
   <p>The boreal chorus frog (<em>Pseudacris maculata</em>) is a small frog, usually between three quarters of an inch and an inch and a half long. The color runs from tan to gray to olive or reddish brown. Most have three dark stripes down the back, though the stripes are often broken into spots or blotches, along with a dark line through each eye and a pale line along the upper lip. The toes have small pads, but this is not a climbing frog like the gray treefrogs. Older guides may list it as the western chorus frog or just the chorus frog, which is the name the Iowa DNR uses.</p>
   <figure class="species">
     <img src="boreal-chorus-frog.jpg" width="800" height="533" loading="lazy" alt="Boreal chorus frog, a small tan frog with a dark stripe through the eye and broken dark stripes along its back, resting on a dry leaf">
+    <div class="player" data-player data-name="boreal chorus frog call">
+      <audio preload="none" src="boreal-chorus-frog.mp3"></audio>
+      <button class="play-btn" type="button" aria-label="Play boreal chorus frog call">
+        <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+      </button>
+      <div class="player-main">
+        <span class="player-label">Hear it for yourself: boreal chorus frog call</span>
+        <input class="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek boreal chorus frog call">
+      </div>
+      <span class="player-time" aria-hidden="true">0:00</span>
+      <p class="player-note" role="status" hidden></p>
+    </div>
+    <p class="listen-cue"><strong>Listen to Me:</strong> Boreal chorus frog call</p>
   </figure>
 
   <h2>When and where to hear one</h2>
