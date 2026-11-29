@@ -384,11 +384,3 @@ figure.species img {
   .player { padding: 0.7em 0.8em; gap: 0.7em; }
   .player-time { min-width: 4.6em; }
 }
-
-
-/* "Listen to Me" line under each player */
-figure.species .listen-cue {
-  margin: 0.7em 0 0;
-  font-size: 0.95rem;
-  color: var(--moon);
-}
