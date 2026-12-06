@@ -384,3 +384,32 @@ figure.species img {
   .player { padding: 0.7em 0.8em; gap: 0.7em; }
   .player-time { min-width: 4.6em; }
 }
+
+/* Species index grid */
+ul.species-grid {
+  list-style: none;
+  margin: 0 0 2em;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1.1em;
+}
+ul.species-grid a {
+  display: block;
+  height: 100%;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+ul.species-grid a:hover { border-color: var(--mist); }
+ul.species-grid img {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+ul.species-grid .card-name { display: block; font-weight: 600; padding: 0.6em 0.8em 0; }
+ul.species-grid .card-sound { display: block; font-size: 0.9rem; color: var(--muted); padding: 0.15em 0.8em 0.8em; }
