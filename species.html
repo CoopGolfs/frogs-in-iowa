@@ -10,6 +10,59 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://coopgolfs.github.io/frogs-in-iowa/species.html">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Species index grid: photo on top, name and sound underneath */
+ul.species-grid {
+  list-style: none;
+  margin: 0 0 2em;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.1em;
+}
+ul.species-grid li { margin: 0; padding: 0; list-style: none; }
+ul.species-grid a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--moon);
+}
+ul.species-grid a:hover { border-color: var(--moon); }
+ul.species-grid img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+ul.species-grid .card-name {
+  display: block;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--moon);
+  padding: 0.7em 0.8em 0.2em;
+}
+ul.species-grid .card-sound {
+  display: block;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  color: var(--moon);
+  padding: 0 0.8em 0.9em;
+}
+@media (max-width: 640px) {
+  ul.species-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8em; }
+  ul.species-grid .card-name { font-size: 1.1rem; }
+  ul.species-grid .card-sound { font-size: 0.95rem; }
+}
+</style>
 </head>
 <body>
 
